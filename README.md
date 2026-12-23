@@ -1,2 +1,2 @@
 # portfolio
-A personal portfolio showcasing my journey as a passionate software developer and technology enthusiast. It highlights my technical skills, projects, experience, and creativity in building innovative digital solutions. Explore my work, discover what I'm learning, and follow my journey in technology and software development.
+A personal developer portfolio built using HTML, CSS, JavaScript, TypeScript, PHP, and . It showcases my technical skills, projects, achievements, creativity, and journey as a passionate software developer and technology enthusiast.
